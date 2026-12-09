@@ -26,8 +26,9 @@
 
 **[Accountability Duo](https://github.com/tidalu/accountability-duo)** — Telegram Mini App for accountability partners and goal tracking.
 
-**[Algoviz](https://algoviz.tidalu.org)** — An interactive algorithm visualizer built with React, Vite, TypeScript, and a small Express auth server
+**[Algoviz](https://algoviz.tidalu.org)** — An interactive algorithm visualizer built with React, Vite, TypeScript, and a small Express auth server  
 
+**[Student performance](https://github.com/Student-performance/Student_performance)** — Retrospective educational experiment for student performance risk analysis using Express, EJS, local SQLite, and a bounded Python prediction CLI.
 ---
 
 CS @ University of Łódź 
