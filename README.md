@@ -3,7 +3,7 @@
 ```// backend engineer · node.js · typescript · express · postgresql · prisma · redis streams · bullmq · docker · aws · terraform · opentelemetry · k6 · next.js```
 
 [![GitHub](https://img.shields.io/badge/GitHub-tidalu-black?style=flat-square&logo=github)](https://github.com/tidalu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tidalu-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ulugbek-norbuta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ulugbek_Norbuta-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ulugbek-norbuta)
 [![Email](https://img.shields.io/badge/Email-sweulugbek@gmail.com-black?style=flat-square&logo=gmail)](mailto:sweulugbek@gmail.com)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
