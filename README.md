@@ -14,7 +14,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
 
-> 🟢 Building **HabitFlow** — habit tracker API &nbsp;·&nbsp; open to backend roles 
+> 🟢 Building **Focuslog** — Daily journaling app &nbsp;·&nbsp; FocusLog is a privacy-first personal journaling backend built with Node.js, TypeScript, PostgreSQL, and Redis that processes daily notes asynchronously with LLMs (supporting local Ollama, BYOK, or full AI opt-out). It extracts tags, topic threads, periodic summaries, and a per-user knowledge graph while keeping raw journal text isolated per user and out of logs, streams, traces, and admin views. Designed for constrained hardware (2 vCPU / 2 GB RAM), the architecture uses a Transactional Outbox, Redis Streams consumer groups, bulkhead queues, circuit breakers, load shedding, PgBouncer, and single-flight caching to stay fast and reliable under load and downstream AI outages.
 
 ---
 
