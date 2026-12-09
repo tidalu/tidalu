@@ -26,7 +26,7 @@
 
 **[Accountability Duo](https://github.com/tidalu/accountability-duo)** — Telegram Mini App for accountability partners and goal tracking.
 
-**[Accountability Duo](https://algoviz.tidalu.org)** — An interactive algorithm visualizer built with React, Vite, TypeScript, and a small Express auth server
+**[Algoviz](https://algoviz.tidalu.org)** — An interactive algorithm visualizer built with React, Vite, TypeScript, and a small Express auth server
 
 ---
 
